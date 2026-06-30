@@ -1,0 +1,510 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>MindBloom | Daily Thought Companion</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Roboto:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="data:,">
+</head>
+
+
+<body>
+
+    <header>
+
+        <nav class="navbar">
+
+            <h1 class="logo">
+                MindBloom 
+            </h1>
+
+
+            <ul class="nav-links">
+
+                <li>
+                    <a href="#home">Home</a>
+                </li>
+
+                <li>
+                    <a href="#thoughts">Thoughts</a>
+                </li>
+
+                <li>
+                    <a href="#about">About</a>
+                </li>
+
+            </ul>
+            <button 
+                id="theme-btn"
+                aria-label="Toggle dark mode and light mode">
+
+                <span class="sun">☀️</span>
+
+                <span class="moon">🌙</span>
+
+            </button>
+
+           <button 
+                class="menu-btn"
+                aria-label="Toggle navigation menu"
+                aria-expanded="false"
+                title="Menu">
+
+                 ☰
+
+            </button>
+
+
+        </nav>
+
+    </header>
+
+
+    <main>
+
+        <section class="hero" id = "home">
+
+
+            <div class="hero-content">
+
+
+                <h2>
+                    Bloom Your Mind With A Thought
+                </h2>
+
+
+                <p>
+                    Choose how you feel and discover a thought
+                    that matches your day.
+                </p>
+
+
+            </div>
+
+
+        </section>
+
+        <section class="mood-section">
+
+
+            <h2>
+                How are you feeling today?
+            </h2>
+
+
+
+            <div class="mood-buttons">
+
+
+                <button 
+                    class="mood-btn"
+                    aria-label="Select Happy mood">
+
+                    Happy
+
+                </button>
+
+
+                <button 
+                    class="mood-btn"
+                    aria-label="Select Calm mood">
+
+                    Calm
+
+                </button>
+
+
+                <button 
+                    class="mood-btn"
+                    aria-label="Select Tired mood">
+
+                    Tired
+
+                </button>
+
+
+                <button 
+                    class="mood-btn"
+                    aria-label="Select Motivated mood">
+
+                    Motivated
+
+                </button>
+
+
+            </div>
+
+       <label for="feeling-input">
+
+        Describe your feelings
+
+        </label>
+
+
+        <textarea 
+        id="feeling-input"
+        aria-label="Describe your current feelings"
+        rows="5"
+        placeholder="Describe how you are feeling...">
+        </textarea>
+
+            <button 
+        id="generate-btn"
+        aria-label="Generate a thought based on your mood">
+
+                Generate Thought
+
+            </button>
+
+
+
+        </section>
+
+        <section class="thought-section" id = "thoughts">
+
+
+            <article class="thought-card">
+
+
+                <h2>
+                    Today's Thought
+                </h2>
+
+
+               <p 
+                id="thought-text"
+                aria-live="polite">
+
+                Your thought will appear here...
+
+                </p>
+
+
+                <p id="mood-display">
+
+
+                </p>
+
+                <button 
+                    id="random-btn"
+                    aria-label="Generate a random thought">
+
+                Random Thought
+
+            </button>
+
+
+<button id="favorite-btn" aria-label="Save this thought as favorite">
+
+    ⭐ Save Favorite
+
+</button>
+
+            </article>
+
+
+        </section>
+
+        <section class="history-section">
+
+    <h2>
+        Your Mood History..
+    </h2>
+
+    <div id="history-container" aria-live="polite">
+
+        No mood history yet...
+
+    </div>
+    <button id="clear-history-btn" aria-label="Clear mood history">
+
+    🗑️ Clear History
+
+    </button>
+</section>
+<section class="favorites-section">
+
+
+<h2>
+    Your Favorite Thoughts ⭐
+</h2>
+
+
+<div id="favorites-container" aria-live="polite">
+
+No favorites saved yet...
+
+</div>
+
+<button id="clear-favorites-btn" aria-label="Clear favorite thoughts">
+
+    🗑️ Clear Favorites
+
+</button>
+</section>
+<section id="calendar-section">
+
+    <h2>
+        Your Mood Calendar
+    </h2>
+
+
+    <div class="calendar-container">
+
+
+        <h3 id="calendar-month"></h3>
+
+
+        <div class="calendar-weekdays">
+
+            <span>Mon</span>
+            <span>Tue</span>
+            <span>Wed</span>
+            <span>Thu</span>
+            <span>Fri</span>
+            <span>Sat</span>
+            <span>Sun</span>
+
+        </div>
+
+
+        <div id="calendar-grid">
+
+        </div>
+
+
+    </div>
+
+</section>
+<section class="streak-section">
+    <button id="reset-streak-btn" aria-label="Reset your positivity streak">
+
+🔥 Reset Streak
+
+</button>
+    <h2>
+        Your Positivity Streak 🔥
+    </h2>
+
+
+    <div id="streak-container" aria-live="polite">
+
+        Streak: 0 days
+
+    </div>
+
+
+</section>
+        <section class="inspiration-section">
+
+
+            <h2>
+                Daily Inspiration
+            </h2>
+
+
+
+            <div class="inspiration-grid">
+
+
+                <article>
+
+                    <p>
+                        Small steps every day create big changes.
+                    </p>
+
+                </article>
+
+
+
+
+                <article>
+
+                    <p>
+                        A peaceful mind creates a beautiful life.
+                    </p>
+
+                </article>
+
+
+
+
+                <article>
+
+                    <p>
+                        Believe in your journey.
+                    </p>
+
+                </article>
+
+            </div>
+        </section>
+    </main>
+<footer id="about">
+
+
+    <div class="about-content">
+
+
+        <h2>
+            About MindBloom 
+        </h2>
+
+
+        <p>
+
+        MindBloom is a daily thought companion designed
+        to help users understand their emotions, reflect
+        on their feelings, and build a positive mindset.
+
+        </p>
+
+
+
+        <div class="about-grid">
+
+
+            <div class="about-card">
+
+                <h3>
+                    🌱 Mood Tracking
+                </h3>
+
+                <p>
+                Select your mood or describe how you feel.
+                MindBloom analyzes your emotions and gives
+                you a personalized thought.
+                </p>
+
+            </div>
+
+
+
+
+            <div class="about-card">
+
+                <h3>
+                    💭 Daily Thoughts
+                </h3>
+
+                <p>
+                Receive meaningful thoughts based on your
+                current mood to encourage reflection and
+                positivity.
+                </p>
+
+            </div>
+
+
+
+
+
+            <div class="about-card">
+
+                <h3>
+                    🔥 Growth Streak
+                </h3>
+
+                <p>
+                Maintain a daily positivity streak and
+                build a consistent self-reflection habit.
+                </p>
+
+            </div>
+
+
+
+
+
+            <div class="about-card">
+
+                <h3>
+                    📜 Mood History
+                </h3>
+
+                <p>
+                Track your previous emotions and observe
+                your personal growth journey.
+                </p>
+
+            </div>
+
+
+
+
+
+            <div class="about-card">
+
+                <h3>
+                    ⭐ Favorites
+                </h3>
+
+                <p>
+                Save thoughts that inspire you and revisit
+                them whenever you need motivation.
+                </p>
+
+            </div>
+
+
+
+
+            <div class="about-card">
+
+                <h3>
+                    🌙 Personal Experience
+                </h3>
+
+                <p>
+                Enjoy a calm interface with dark mode and
+                smooth animations for a relaxing experience.
+                </p>
+
+            </div>
+
+
+
+        </div>
+
+
+
+
+        <h3 class="tech-title">
+            Built With 💻
+        </h3>
+
+
+        <p>
+
+        HTML • CSS • JavaScript • LocalStorage
+
+        </p>
+
+
+
+    </div>
+
+
+
+    <div class="footer-bottom">
+
+
+        <p>
+        © 2026 MindBloom | Made with 🌱
+        </p>
+
+
+    </div>
+
+
+</footer>
+    <script src="script.js"></script>
+</body>
+
+</html>

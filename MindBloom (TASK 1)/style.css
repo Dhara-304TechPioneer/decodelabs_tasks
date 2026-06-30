@@ -1,0 +1,1243 @@
+html {
+
+    scroll-behavior:smooth;
+
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body {
+
+    font-family: "Roboto", sans-serif;
+
+    background: #F2F0EA;
+
+    color: #3D3530;
+
+    line-height: 1.6;
+
+}
+
+
+header {
+
+    background:#A5856F;
+
+    padding:1rem;
+
+    position:sticky;
+
+    top:0;
+
+    z-index:1000;
+
+}
+
+
+.navbar {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+}
+
+
+
+.logo {
+
+    color: white;
+
+    font-size: clamp(1.5rem, 4vw, 2.2rem);
+
+}
+
+
+
+.nav-links {
+
+    display: none;
+
+    list-style: none;
+
+    gap: 2rem;
+
+}
+
+@media (min-width:768px){
+
+
+.navbar {
+
+    position:static;
+
+}
+
+
+.nav-links {
+
+    display:flex;
+
+    position:static;
+
+    flex-direction:row;
+
+    background:transparent;
+
+    width:auto;
+
+    padding:0;
+
+    border-radius:0;
+
+    gap:2rem;
+
+    box-shadow:none;
+
+}
+
+
+.menu-btn {
+
+    display:none;
+
+}
+
+
+.inspiration-grid {
+
+    grid-template-columns:repeat(3,1fr);
+
+}
+
+
+}
+
+
+body.dark .nav-links {
+
+
+    background:#332B27;
+
+
+}
+
+
+
+.nav-links a {
+
+
+    display:block;
+
+    padding:0.5rem;
+
+
+}
+
+.nav-links a {
+
+    text-decoration: none;
+
+    color: white;
+
+}
+
+.nav-links a:visited {
+    color:white;
+}
+
+.menu-btn {
+
+
+    background:#A0D4E0;
+
+    border:none;
+
+    color:white;
+
+    width:40px;
+
+    height:40px;
+
+    border-radius:50%;
+
+    font-size:1.3rem;
+
+    cursor:pointer;
+
+    transition:0.3s;
+
+
+}
+
+
+
+.menu-btn:hover {
+
+
+    transform:rotate(90deg);
+
+
+}
+
+.hero {
+
+    min-height: 60vh;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    text-align: center;
+
+    padding: 2rem;
+
+}
+
+.hero h2 {
+
+
+    font-family: "Montserrat", serif;
+
+    font-size: clamp(2rem, 6vw, 4rem);
+
+    margin-bottom: 1rem;
+
+}
+
+.hero p {
+
+    max-width: 600px;
+
+    margin: auto;
+
+}
+
+
+.mood-section {
+
+    padding: 2rem;
+
+    text-align: center;
+
+}
+
+.mood-buttons {
+
+
+    display: flex;
+
+    flex-wrap: wrap;
+
+    justify-content: center;
+
+    gap: 1rem;
+
+    margin: 2rem 0;
+
+}
+
+.mood-btn,
+#generate-btn {
+
+
+    padding: 0.8rem 1.5rem;
+
+    border-radius: 30px;
+
+    border: none;
+
+    cursor: pointer;
+
+    background: #A0D4E0;
+
+    color: white;
+
+    transition: 0.3s;
+
+}
+
+.mood-btn:hover,
+#generate-btn:hover {
+
+    transform: translateY(-5px);
+
+}
+
+.thought-section {
+
+
+    padding: 2rem;
+
+}
+
+.thought-card {
+
+
+    background: #FFFFFF;
+
+    padding: 2rem;
+
+    border-radius: 20px;
+
+    text-align: center;
+
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+
+}
+
+#thought-text {
+
+    font-size: 1.2rem;
+
+    margin: 1rem;
+
+}
+
+.inspiration-section {
+
+    padding: 2rem;
+
+}
+
+.inspiration-grid {
+
+
+    display: grid;
+
+    grid-template-columns: 1fr;
+
+    gap: 1.5rem;
+
+}
+
+.inspiration-grid article {
+
+
+    background: #FFFFFF;
+
+    padding: 1.5rem;
+
+    border-radius: 15px;
+
+}
+
+
+footer {
+
+
+    background:#A5856F;
+
+    color:white;
+
+    text-align:center;
+
+    padding:3rem 1rem;
+
+}
+
+.about-content {
+
+
+    max-width:700px;
+
+    margin:auto;
+
+}
+
+.about-content h2 {
+
+
+    margin-bottom:1rem;
+
+}
+
+.footer-bottom {
+
+
+    margin-top:2rem;
+
+    opacity:0.8;
+
+
+}
+
+
+.mood-btn.active {
+
+    background: #A5856F;
+
+    transform: scale(1.08);
+
+}
+
+#feeling-input {
+
+
+    width: 90%;
+
+    max-width: 500px;
+
+    height: 120px;
+
+    padding: 1rem;
+
+    margin: 1rem;
+
+    border-radius: 15px;
+
+    border: none;
+
+    resize: none;
+
+    font-family: inherit;
+
+    background: #FFFFFF;
+
+
+}
+
+
+#feeling-input:focus {
+
+
+    outline: 2px solid #A0D4E0;
+
+
+}
+
+.history-section {
+
+    padding: 2rem;
+
+    text-align: center;
+
+}
+
+
+#history-container {
+
+    background: #FFFFFF;
+
+    margin-top: 1rem;
+
+    padding: 1.5rem;
+
+    border-radius: 20px;
+
+    min-height: 100px;
+
+}
+
+.history-item {
+
+    padding: 0.8rem;
+
+    margin: 0.5rem;
+
+    background: white;
+
+    border-radius: 12px;
+
+}
+
+.streak-section {
+
+    padding: 2rem;
+
+    text-align: center;
+
+}
+
+
+#streak-container {
+
+    background: #FFFFFF;
+
+    margin-top: 1rem;
+
+    padding: 2rem;
+
+    border-radius: 20px;
+
+    font-size: 1.5rem;
+
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+
+}
+body.dark footer h2,
+body.dark footer h3 {
+
+    color:#FFFFFF;
+
+}
+
+body.dark {
+
+
+    background:#1E1B1A;
+
+    color:#FFFFFF;
+
+
+}
+
+
+
+body.dark header,
+body.dark footer {
+
+
+    background:#2B2420;
+
+
+}
+
+body.dark .thought-card,
+body.dark .inspiration-grid article,
+body.dark #history-container,
+body.dark #streak-container,
+body.dark #feeling-input,
+body.dark .about-card {
+
+    background:#332B27;
+
+    color:#FFFFFF;
+
+}
+
+body.dark .thought-card p,
+body.dark .inspiration-grid p,
+body.dark .history-item,
+body.dark .about-card p {
+
+    color:#FFFFFF;
+
+}
+
+.thought-card,
+.inspiration-grid article,
+#history-container,
+#streak-container,
+#feeling-input,
+.about-card {
+
+    color:#3D3530;
+
+}
+
+body.dark .mood-btn,
+body.dark #generate-btn {
+
+
+    background:#A5856F;
+
+
+}
+
+.thought-card,
+.history-item,
+.inspiration-grid article {
+
+
+    animation: appear 0.6s ease;
+
+
+}
+
+@keyframes appear {
+
+
+    from {
+
+
+        opacity:0;
+
+        transform:translateY(20px);
+
+
+    }
+
+
+
+    to {
+
+
+        opacity:1;
+
+        transform:translateY(0);
+
+
+    }
+
+
+}
+
+#random-btn,
+#favorite-btn {
+
+
+    margin:1rem;
+
+    padding:0.8rem 1.5rem;
+
+    border:none;
+
+    border-radius:30px;
+
+    cursor:pointer;
+
+    background:#A0D4E0;
+
+    color:white;
+
+
+}
+
+.favorites-section {
+
+
+    padding:2rem;
+
+    text-align:center;
+
+
+}
+
+#favorites-container {
+
+
+    background:#FFFFFF;
+
+    padding:1.5rem;
+
+    border-radius:20px;
+
+}
+
+.favorite-item {
+
+
+    background:white;
+
+    padding:1rem;
+
+    margin:1rem;
+
+    border-radius:15px;
+
+
+}
+
+.calendar-section {
+
+    padding:2rem;
+
+    text-align:center;
+
+}
+body.dark .calendar-day {
+
+    background:#332B27;
+
+    color:#FFFFFF;
+
+}
+
+#calendar-container {
+
+    display:grid;
+
+    grid-template-columns:repeat(7,1fr);
+
+    gap:10px;
+
+    margin-top:2rem;
+
+}
+
+
+
+.calendar-day {
+
+
+    background:#FFFFFF;
+
+    padding:1rem;
+
+    border-radius:15px;
+
+    min-height:70px;
+
+
+}
+
+
+
+.calendar-day span {
+
+    display:block;
+
+    font-size:1.5rem;
+
+}
+
+.nav-links a {
+
+
+    position:relative;
+
+
+}
+
+
+
+.nav-links a::after {
+
+
+    content:"";
+
+    position:absolute;
+
+    width:0;
+
+    height:2px;
+
+    background:white;
+
+    left:0;
+
+    bottom:-5px;
+
+    transition:0.3s;
+
+
+}
+
+
+
+.nav-links a:hover::after {
+
+
+    width:100%;
+
+
+}
+
+
+.about-grid {
+
+
+    margin-top:2rem;
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+
+    gap:1.5rem;
+
+
+}
+
+
+
+.about-card {
+
+
+    background:#FFFFFF;
+
+    padding:1.5rem;
+
+    border-radius:20px;
+
+    transition:0.3s;
+
+
+}
+
+
+
+.about-card:hover {
+
+
+    transform:translateY(-8px);
+
+
+}
+
+
+
+.about-card h3 {
+
+
+    margin-bottom:1rem;
+
+
+}
+
+
+
+.tech-title {
+
+
+    margin-top:3rem;
+
+}
+
+#theme-btn {
+
+
+    width:70px;
+
+    height:35px;
+
+    border-radius:30px;
+
+    border:none;
+
+    background:#FFFFFF;
+
+    cursor:pointer;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:space-between;
+
+    padding:5px;
+
+    position:relative;
+
+    transition:0.3s;
+
+
+}
+
+
+
+#theme-btn span {
+
+
+    font-size:16px;
+
+    z-index:2;
+
+
+}
+
+
+
+#theme-btn::before {
+
+
+    content:"";
+
+    position:absolute;
+
+    width:27px;
+
+    height:27px;
+
+    border-radius:50%;
+
+    background:#A5856F;
+
+    left:4px;
+
+    transition:0.3s;
+
+
+}
+
+body.dark #theme-btn::before {
+
+
+    transform:translateX(34px);
+
+    background:#A5856F;
+
+}
+
+
+
+body.dark #theme-btn {
+
+
+    background:#332B27;
+
+
+}
+
+body.dark .history-item {
+
+
+    background:#3A302B;
+
+    color:#FFFFFF;
+
+
+}
+
+body.dark .favorite-item {
+
+
+    background:#3A302B;
+
+    color:#FFFFFF;
+
+
+}
+
+
+
+
+
+.history-item,
+.favorite-item {
+
+
+    color:#3D3530;
+
+}
+body.dark .calendar-day {
+
+    background:#332B27;
+
+    color:#FFFFFF;
+
+}
+
+section,
+footer {
+
+    scroll-margin-top: 90px;
+
+}
+header {
+
+
+    backdrop-filter:blur(10px);
+
+
+}
+
+
+
+body.dark header {
+
+
+    background:rgba(43,36,32,0.85);
+
+
+}
+.show-menu {
+
+    display:flex;
+
+    animation: menuOpen 0.3s ease;
+
+}
+
+
+@keyframes menuOpen {
+
+    from {
+
+        opacity:0;
+        transform:translateY(-10px);
+
+    }
+
+    to {
+
+        opacity:1;
+        transform:translateY(0);
+
+    }
+
+}
+
+.loading {
+
+    font-size:1.2rem;
+
+    animation:pulse 1s infinite;
+
+}
+
+
+
+@keyframes pulse {
+
+
+    0% {
+
+        opacity:0.3;
+
+    }
+
+
+    50% {
+
+        opacity:1;
+
+    }
+
+
+    100% {
+
+        opacity:0.3;
+
+    }
+
+
+}
+
+#generate-btn:active {
+
+
+    transform:scale(0.95);
+
+
+}
+
+
+#clear-history-btn,
+#clear-favorites-btn {
+
+
+    margin-top:1rem;
+
+    padding:0.7rem 1.5rem;
+
+    border:none;
+
+    border-radius:25px;
+
+    cursor:pointer;
+
+    background:#C97B7B;
+
+    color:white;
+
+    transition:0.3s;
+
+
+}
+
+
+
+#clear-history-btn:hover,
+#clear-favorites-btn:hover {
+
+
+    transform:translateY(-3px);
+
+}
+
+#reset-streak-btn {
+
+
+    margin-top:1rem;
+
+    padding:0.7rem 1.5rem;
+
+    border:none;
+
+    border-radius:25px;
+
+    background:#C97B7B;
+
+    color:white;
+
+    cursor:pointer;
+
+
+}
+
+
+
+#calendar-container {
+
+    background:#FFFFFF;
+
+    padding:2rem;
+
+    border-radius:20px;
+
+}
+
+
+
+#calendar-month {
+
+    margin-bottom:1rem;
+
+}
+
+
+
+.calendar-weekdays,
+#calendar-grid {
+
+
+    display:grid;
+
+    grid-template-columns:repeat(7,1fr);
+
+    gap:10px;
+
+}
+
+
+
+.calendar-weekdays span {
+
+
+    font-weight:600;
+
+}
+
+
+
+.calendar-box {
+
+
+    min-height:80px;
+
+    background:white;
+
+    border-radius:15px;
+
+    padding:0.5rem;
+
+    text-align:center;
+
+
+}
+
+
+
+.calendar-box span {
+
+
+    display:block;
+
+    font-size:1.5rem;
+
+    margin-top:10px;
+
+
+}
+
+
+
+.empty {
+
+
+    visibility:hidden;
+
+}
+
+
+
+
+
+body.dark #calendar-container {
+
+    background:#332B27;
+
+}
+
+
+body.dark .calendar-box {
+
+    background:#3A302B;
+
+    color:#FFFFFF;
+
+}
+
+
+button:focus,
+textarea:focus,
+a:focus {
+
+    outline: 3px solid #A0D4E0;
+    outline-offset: 4px;
+
+}
+
+
+
+button {
+
+    cursor: pointer;
+
+}
+
+
+textarea {
+
+    resize: vertical;
+
+}
+
+@media (min-width:1024px){
+
+
+.hero {
+
+    min-height:90vh;
+
+}
+
+
+.mood-section,
+.thought-section,
+.inspiration-section,
+.history-section,
+.favorites-section {
+
+    padding:4rem;
+
+}
+
+
+.hero h2 {
+
+    font-size:4rem;
+
+}
+
+
+}
+
+h1,
+h2,
+h3,
+.logo {
+
+    font-family:"Montserrat", sans-serif;
+
+}
+
+@media (max-width:767px){
+
+.nav-links{
+
+background:#A5856F;
+
+}
+
+}

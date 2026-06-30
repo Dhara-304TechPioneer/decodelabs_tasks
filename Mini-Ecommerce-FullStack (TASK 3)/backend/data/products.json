@@ -1,0 +1,34 @@
+[
+  {
+    "id": 1,
+    "name": "Classic White T-Shirt",
+    "description": "A comfortable classic white cotton t-shirt.",
+    "price": 19.99,
+    "category": "Clothing",
+    "image": "https://via.placeholder.com/300x200?text=T-Shirt"
+  },
+  {
+    "id": 2,
+    "name": "Blue Jeans",
+    "description": "Stylish blue denim jeans with a modern cut.",
+    "price": 49.99,
+    "category": "Clothing",
+    "image": "https://via.placeholder.com/300x200?text=Jeans"
+  },
+  {
+    "id": 3,
+    "name": "Wireless Headphones",
+    "description": "Noise-cancelling over-ear headphones.",
+    "price": 99.99,
+    "category": "Electronics",
+    "image": "https://via.placeholder.com/300x200?text=Headphones"
+  },
+  {
+    "id": 4,
+    "name": "Coffee Mug",
+    "description": "Ceramic mug for your morning coffee.",
+    "price": 9.99,
+    "category": "Home",
+    "image": "https://via.placeholder.com/300x200?text=Mug"
+  }
+]
